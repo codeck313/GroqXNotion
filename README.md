@@ -1,7 +1,7 @@
-# GroqXNotion for Papers
+# GroqXNotion
 Notion is cool! But paying for AI sucks ;-;
 
-Use models available via Groq for free with Notion's database. I use it with my papers, auto populating the Summary (based on what you are working on!), Author names and also some interesting questions which might be fun to look at!
+Use models available via Groq for free with Notion's database. I use it with my papers, auto populating the Summary (based on what you are working on!), Author names and also some interesting questions which might be fun to look at! But you could use it with whatever you like the principles remain the same. You might need to edit the code a bit
 
 Also you get to chat with your papers, comes in clutch when you want to find that one paper :)
 
@@ -79,6 +79,8 @@ Long-Horizon Planning, Representation Learning, SLAM
 ```
 
 Feel free to add or remove any to match your research focus.
+
+You can find a template [here](https://www.notion.so/GrokXNotion-Template-31b8afb63d7b807c8b9de20dfe74a9d0). 
 
 ### 3d. Connect the integration to your database
 
